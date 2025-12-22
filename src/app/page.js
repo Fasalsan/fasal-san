@@ -20,7 +20,7 @@ const Section = ({ id, title, children }) => (
 export default function Home() {
 
   return (
-    <div >
+    <div className='w-full h-full'>
       <Navbar />
       <main className="pt-20">
         <Section id="Home" title="Home">

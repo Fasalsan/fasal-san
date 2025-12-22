@@ -55,7 +55,7 @@ const cardData = [
 ];
 
 export default function Project() {
-    useEffect(() => {
+  useEffect(() => {
     AOS.init({
       duration: 1000, // scroll animation duration
       once: true,     // animate only once
@@ -68,49 +68,49 @@ export default function Project() {
   return (
     <div className="w-full h-fit">
       {/* Title */}
-      <h2 className="text-4xl font-bold text-center mb-12 text-black">
+      <h2 className="text-3xl sm:text-4xl font-bold text-center mb-8 sm:mb-12 text-black pt-8 sm:pt-12">
         My <span className="text-red-500">Project</span>
       </h2>
 
- <div className="w-full bg-gray-200 flex items-center justify-center px-6">
-      <div className="w-full h-fit py-20 max-w-[1200px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-        {cardData.map((card, idx) => (
-          <div
-            key={idx}
-            className="relative group w-full h-[450px] border-4 border-red-300 rounded-2xl overflow-hidden shadow-lg"
-            data-aos="zoom-in"
-            data-aos-delay={idx * 200} // stagger scroll animation
-          >
-            {/* Background Image */}
-            <Image
-              src={card.img}
-              alt={card.title}
-              className="object-cover"
-              fill
-            />
+      <div className="w-full bg-gray-200 flex items-center justify-center px-4 sm:px-6">
+        <div className="w-full h-fit py-10 sm:py-16 md:py-20 max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          {cardData.map((card, idx) => (
+            <div
+              key={idx}
+              className="relative group w-full h-[350px] sm:h-[400px] md:h-[450px] border-4 border-red-300 rounded-2xl overflow-hidden shadow-lg"
+              data-aos="zoom-in"
+              data-aos-delay={idx * 200} // stagger scroll animation
+            >
+              {/* Background Image */}
+              <Image
+                src={card.img}
+                alt={card.title}
+                className="object-cover"
+                fill
+              />
 
-            {/* Slide-Up Overlay */}
-            <div className="absolute inset-0 flex items-end">
-              <div
-                className="w-full h-[80%] bg-gradient-to-b from-orange-500 to-transparent text-black text-center p-6 rounded-t-3xl
+              {/* Slide-Up Overlay */}
+              <div className="absolute inset-0 flex items-end">
+                <div
+                  className="w-full h-[75%] sm:h-[80%] bg-gradient-to-b from-orange-500 to-transparent text-black text-center p-4 sm:p-6 rounded-t-3xl
                   transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out"
-              >
-                <h2 className="text-xl font-bold mb-4">{card.title}</h2>
-                <p className="text-lg leading-tight mb-4">{card.description}</p>
-
-                {/* Link Button */}
-                <button
-                  onClick={() => handleClick(card.title)}
-                  className="inline-block bg-red-500 text-white px-4 py-2 rounded-full shadow hover:bg-red-600 transition cursor-pointer"
                 >
-                  View Project
-                </button>
+                  <h2 className="text-lg sm:text-xl font-bold mb-2 sm:mb-4">{card.title}</h2>
+                  <p className="text-sm sm:text-base md:text-lg leading-tight mb-3 sm:mb-4 line-clamp-4 sm:line-clamp-none">{card.description}</p>
+
+                  {/* Link Button */}
+                  <button
+                    onClick={() => handleClick(card.title)}
+                    className="inline-block bg-red-500 text-white text-sm sm:text-base px-4 sm:px-5 py-2 sm:py-2.5 rounded-full shadow hover:bg-red-600 transition cursor-pointer min-h-[44px] active:scale-95"
+                  >
+                    View Project
+                  </button>
+                </div>
               </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
-    </div>
     </div>
   );
 }

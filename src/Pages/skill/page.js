@@ -26,37 +26,37 @@ export default function Skills() {
     {
       icon: <Grid size={40} className="text-red-500 mx-auto" />,
       title: "UX/UI Design",
-      desc: "I have designed user interfaces and experiences for various projects, including banking apps, grocery stores, e-commerce platforms, and web applications. I am skilled in creating wireframes, prototypes, and high-fidelity designs, with a strong understanding of usability principles and user-centered design. I can effectively turn ideas into visually appealing and intuitive digital products.z",
+      desc: "I have designed user interfaces and experiences for various projects, including banking apps, grocery stores, e-commerce platforms, and web applications. I am skilled in creating wireframes, prototypes, and high-fidelity designs, with a strong understanding of usability principles and user-centered design. I can effectively turn ideas into visually appealing and intuitive digital products.",
     },
   ];
 
   return (
-    <section className="bg-white py-16">
-      <div className="max-w-6xl mx-auto px-6">
+    <section className="bg-white py-12 md:py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Title */}
-        <h2 className="text-4xl font-bold text-center mb-12 text-black">
+        <h2 className="text-3xl sm:text-4xl font-bold text-center mb-8 sm:mb-12 text-black">
           My <span className="text-red-500">Skills</span>
         </h2>
 
         {/* Cards */}
 
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
           {skills.map((skill, index) => (
             <div
               key={index}
-              className="bg-gray-200 border-2 border-red-400 rounded-2xl p-6 text-center flex flex-col items-center shadow hover:shadow-lg transition"
+              className="bg-gray-200 border-2 border-red-400 rounded-2xl p-5 sm:p-6 text-center flex flex-col items-center shadow hover:shadow-lg transition"
               data-aos="flip-right"
               data-aos-delay={index * 200} // stagger animation for each card
             >
               {skill.icon}
-              <h3 className="text-lg font-semibold mt-4 mb-3">
+              <h3 className="text-base sm:text-lg font-semibold mt-4 mb-3">
                 {skill.title}
               </h3>
-              <p className="text-gray-800 text-sm leading-relaxed mb-6">
+              <p className="text-gray-800 text-sm sm:text-base leading-relaxed mb-6 flex-grow">
                 {skill.desc}
               </p>
-              <button className="bg-red-500 text-white font-semibold px-8 py-3 rounded-xl shadow hover:bg-red-600 transition">
+              <button className="bg-red-500 text-white font-semibold px-6 sm:px-8 py-2.5 sm:py-3 rounded-xl shadow hover:bg-red-600 transition min-h-[44px] active:scale-95">
                 Click
               </button>
             </div>
