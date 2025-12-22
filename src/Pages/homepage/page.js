@@ -28,14 +28,14 @@ export default function HomePage() {
                 {/* Left Side (Text) */}
                 <div className="md:w-1/2 space-y-4 md:space-y-6 text-center md:text-left order-2 md:order-1">
                     <div className="flex flex-col gap-3 md:gap-4">
-                        <h1 className="text-lg sm:text-xl md:text-2xl font-bold text-white">Hello It's Me</h1>
+                        <h1 className="text-lg sm:text-xl md:text-2xl font-bold text-white">Hello It&apos;s Me</h1>
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold">
                             <span className="block text-white uppercase" data-aos="flip-left">
                                 san fasal
                             </span>
                         </h2>
                         <h3 className="text-lg sm:text-xl md:text-2xl font-semibold flex flex-wrap justify-center md:justify-start gap-2 md:gap-3 text-white">
-                            And I'm a
+                            And I&apos;m a
                             <span>
                                 <ReactTyped
                                     strings={["Developer", "UX UI Designer", "Graphic Designer"]}
@@ -50,7 +50,7 @@ export default function HomePage() {
                     </div>
 
                     <p className="text-[#525252] text-sm sm:text-base max-w-md mx-auto md:mx-0 leading-relaxed">
-                        I'm SAN FASAL, a developer who loves turning ideas into powerful digital solutions. Whether it's building applications, crafting clean code, or creating seamless user experiences, I believe that development brings ideas to life and connects people through technology. Take a look around — I hope my work inspires you as much as I've enjoyed building it.
+                        I&apos;m SAN FASAL, a developer who loves turning ideas into powerful digital solutions. Whether it&apos;s building applications, crafting clean code, or creating seamless user experiences, I believe that development brings ideas to life and connects people through technology. Take a look around — I hope my work inspires you as much as I&apos;ve enjoyed building it.
                     </p>
 
                     {/* Social Icons */}

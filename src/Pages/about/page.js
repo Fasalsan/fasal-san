@@ -30,7 +30,7 @@ export default function AboutMe() {
           <div className="flex-1 text-center md:text-left">
             <h3 className="text-lg sm:text-xl font-semibold mb-3 text-white">Developer</h3>
             <p className="text-[#808080] text-sm sm:text-base leading-relaxed mb-6">
-              I hold a Bachelor's degree in Computer Science from the Royal University of Phnom Penh and have experience developing both web and mobile applications. As a full stack developer, I am skilled in working across the entire technology stack and enjoy taking on challenges that allow me to deliver complete, efficient solutions. I am now seeking an opportunity to contribute my expertise and grow with your company, and I believe my background aligns well with this position.
+              I hold a Bachelor&apos;s degree in Computer Science from the Royal University of Phnom Penh and have experience developing both web and mobile applications. As a full stack developer, I am skilled in working across the entire technology stack and enjoy taking on challenges that allow me to deliver complete, efficient solutions. I am now seeking an opportunity to contribute my expertise and grow with your company, and I believe my background aligns well with this position.
             </p>
 
             <button className="bg-blue-700 text-white font-medium text-sm sm:text-base md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl hover:scale-105 duration-150 cursor-pointer
